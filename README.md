@@ -1,1 +1,43 @@
-# -Excel-Portfolio
+# Excel Learning Portfolio
+
+A structured record of my Excel learning journey, covering **Basic, Intermediate, and Advanced Excel** across 35 learning days.
+
+## Learning roadmap
+
+| Level | Duration | Focus |
+|---|---:|---|
+| Basic Excel | 15 days | Spreadsheet fundamentals, data entry, formatting, formulas, data organisation, charts, and printing |
+| Intermediate Excel | 10 days | Logical, statistical, text and date functions, data validation, conditional formatting, and PivotTables |
+| Advanced Excel | 10 days | Lookup and dynamic-array functions, advanced formulas, What-If Analysis, dashboards, macros, and VBA |
+
+## Repository structure
+
+```text
+Excel-Portfolio/
+├── README.md
+├── Basic/
+│   ├── Day-01.md
+│   └── ... Day-15.md
+├── Intermediate/
+│   ├── Day-01.md
+│   └── ... Day-10.md
+└── Advanced/
+    ├── Day-01.md
+    └── ... Day-10.md
+```
+
+## Learning outcomes
+
+- Understand and organise workbook data confidently.
+- Use Excel formulas and functions for calculations and analysis.
+- Clean, validate, sort, filter, and format datasets.
+- Summarise information with PivotTables, charts, and dashboards.
+- Explore advanced formulas and automation concepts.
+
+## How to use this portfolio
+
+Each day has a separate Markdown file containing the lesson topic and a concise outline of the concepts covered. The files are organised by learning level so the curriculum can be followed in sequence.
+
+## Note
+
+This repository documents the topics covered during my learning. Practical exercises and project files can be added as the portfolio develops.
