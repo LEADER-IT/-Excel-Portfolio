@@ -18,6 +18,10 @@ Create a purchase log and add a Category dropdown with four categories. Try ente
 ## 5. Practice task
 Give one example of a field that should use a dropdown and explain why.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but setup is easier on a laptop.** In Excel desktop, select the input cells and use Data > Data Validation; in Google Sheets, use Data > Data validation. Mobile apps may allow selecting dropdown values but offer fewer setup controls. Create the dropdown on a laptop when possible, then test it on mobile.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
