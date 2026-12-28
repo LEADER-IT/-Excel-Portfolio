@@ -18,6 +18,10 @@ Enter sales for five products. Insert a column chart, title it Product Sales, an
 ## 5. Practice task
 Choose a chart for comparing products and another for monthly trends. Explain your choices.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, select the data and look for Insert > Chart; then choose a chart type and edit its title. On a laptop, use Insert > Chart in Excel or Google Sheets. A laptop gives more room to format chart labels and layout.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
