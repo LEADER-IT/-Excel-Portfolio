@@ -18,6 +18,10 @@ Enter 12 monthly sales values, name the range MonthlySales, calculate its total 
 ## 5. Practice task
 Why is =SUM(MonthlySales) easier to understand than =SUM(B2:B13)?
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but setup is easier on a laptop.** In desktop Excel, use Formulas > Define Name or Name Manager; in Google Sheets, use Data > Named ranges. On mobile, named-range management may be limited or harder to find, so create and manage names on a laptop where possible.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
