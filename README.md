@@ -36,7 +36,7 @@ Excel-Portfolio/
 
 ## How to use this portfolio
 
-Each day has a separate Markdown file containing the lesson topic and a concise outline of the concepts covered. The files are organised by learning level so the curriculum can be followed in sequence.
+Each day has a separate beginner-friendly Markdown lesson. Every lesson includes the topic, a simple meaning, an explanation, a real-life example, a self-practice mini-project, and a practice task. The files are organised by learning level so the curriculum can be followed in sequence.
 
 ## Note
 
