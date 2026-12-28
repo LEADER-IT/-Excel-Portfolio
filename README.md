@@ -41,3 +41,7 @@ Each day has a separate beginner-friendly Markdown lesson. Every lesson includes
 ## Note
 
 This repository documents the topics covered during my learning. Practical exercises and project files can be added as the portfolio develops.
+
+
+## Device compatibility in every lesson
+Each daily lesson includes a **Device guide** that clearly says whether the practice works on Mobile, Laptop, or Both. It gives practical steps for Excel and/or Google Sheets and warns learners when a feature is limited or version-dependent. For advanced desktop-only tools such as VBA, Solver, and some PivotTable features, the lesson explains the limitation and suggests what can still be practised on mobile.
