@@ -18,6 +18,10 @@ Enter five full names. Fill a serial-number sequence, use Flash Fill to extract 
 ## 5. Practice task
 Compare AutoFill and Flash Fill. Explain why you should review Find and Replace before confirming.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), with some limits.** On mobile, use the fill handle or copy/paste to extend a pattern; look in the menu for Find. Flash Fill is mainly a desktop Excel feature, so use a formula or manual pattern in Google Sheets/mobile if it is unavailable. On a laptop, use Home > Fill or Data > Flash Fill in Excel; use Edit > Find and replace in Google Sheets.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
