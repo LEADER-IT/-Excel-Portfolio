@@ -18,6 +18,10 @@ In a marks table, select the marks column and create a rule to highlight values 
 ## 5. Practice task
 Change a mark so it crosses a rule threshold and observe how its appearance updates.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, select the cells and look under Home or Format for Conditional Formatting. On a laptop, use Home > Conditional Formatting in Excel or Format > Conditional formatting in Google Sheets. Choose a simple rule such as highlighting values greater than a target.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
