@@ -18,6 +18,10 @@ Enter several valid dates. Use DAY, MONTH, and YEAR in adjacent columns. Add TOD
 ## 5. Practice task
 Explain the difference between TODAY() and NOW().
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Enter TODAY, NOW, DAY, MONTH, and YEAR formulas on either device. Mobile works well for short examples; a laptop is easier for filling formulas down a full date list. Remember that NOW and TODAY update based on the spreadsheet's calculation settings.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
