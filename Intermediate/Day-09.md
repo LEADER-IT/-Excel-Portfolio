@@ -18,6 +18,10 @@ Create a sales table with Date, Product, Salesperson, and Amount. Build a PivotT
 ## 5. Practice task
 Refresh the PivotTable after adding a new source record and check whether the new data is included.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop recommended.** On mobile, you may view and interact with PivotTables, depending on the app and version, but creating or changing PivotTables and PivotCharts is much easier on a laptop. Use Insert > PivotTable in Excel desktop; in Google Sheets use Insert > Pivot table. PivotChart options differ between the two apps.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
