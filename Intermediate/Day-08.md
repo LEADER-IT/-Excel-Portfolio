@@ -18,6 +18,10 @@ Create a task tracker with Task, Owner, Due Date, and Status. Use a formula-base
 ## 5. Practice task
 Change a due date or status and confirm that the rule updates correctly.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), with setup easier on a laptop.** Excel desktop provides the full Conditional Formatting rule tools; Google Sheets has Format > Conditional formatting. Mobile apps can display many rules and may allow simple edits, but advanced rule setup can be limited. Build complex rules on a laptop.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
