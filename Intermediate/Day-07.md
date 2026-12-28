@@ -3,14 +3,23 @@
 ## Topic
 Data Validation and Dropdowns
 
-## Lesson overview
-Control cell entries using validation rules and create dropdown lists for consistent data entry.
+## 1. Meaning
+Data Validation restricts what users can enter into a cell; a dropdown list helps users choose from approved options.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Select cells and open Data > Data Validation. Choose a type such as List, Whole Number, Date, or Decimal. For a dropdown, provide a source list and optionally an input message or error alert.
+
+## 3. Real-life example
+A purchase register can use a dropdown for categories such as Food, Travel, and Stationery to avoid inconsistent spelling.
+
+## 4. Learn by doing: mini-project
+Create a purchase log and add a Category dropdown with four categories. Try entering an unlisted value and observe the validation message.
+
+## 5. Practice task
+Give one example of a field that should use a dropdown and explain why.
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
