@@ -18,6 +18,10 @@ Create a 10-student marksheet. Select the full table, the marks column, and the 
 ## 5. Practice task
 Write three range references and describe which cells each includes.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Enter and select ranges on either device. On mobile, use the selection handles carefully; on a laptop, drag or type the range in the Name Box. Range references such as A2:A10 work in both Excel and Google Sheets.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
