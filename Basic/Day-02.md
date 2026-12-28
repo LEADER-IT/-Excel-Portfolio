@@ -3,14 +3,24 @@
 ## Topic
 Rows, Columns, Cells and Ranges
 
-## Lesson overview
-Learn how rows and columns organise worksheet data. Identify cells by their addresses and select individual cells, multiple cells, and ranges.
+## 1. Meaning
+Rows run horizontally, columns run vertically, a cell is where a row and column meet, and a range is a selection of one or more cells.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Rows are numbered and columns are lettered. A cell address combines its column letter and row number, such as B3. A range uses the first and last cell separated by a colon, such as A1:C5. Select a cell by tapping or clicking it; select a range by dragging or using the Name Box.
+
+## 3. Real-life example
+A student marksheet may use column A for names, column B for roll numbers, and columns C to E for subject marks. The marks for one student might occupy C2:E2.
+
+## 4. Learn by doing: mini-project
+Create a table with Name, Roll No, English, IT, and Maths headings. Enter five sample students and select the marks range C2:E6.
+
+## 5. Practice task
+Write the cell addresses of three cells and identify the range containing all five students' marks.
+
+## Key takeaway
+You should be able to explain this topic in your own words and use it in a simple worksheet.
 
 ---
 
-[Back to the Excel Learning Portfolio](../README.md)
+[Back to the Excel Learning Portfolio](../README.md) · [Basic Excel folder](./)
