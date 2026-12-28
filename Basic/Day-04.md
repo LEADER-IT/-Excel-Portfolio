@@ -3,14 +3,24 @@
 ## Topic
 Basic Formulas and Operators
 
-## Lesson overview
-Create basic calculations using formulas and operators. Practise the SUM, AVERAGE, MIN, MAX, and COUNT functions.
+## 1. Meaning
+A formula is an instruction that calculates a result. Excel functions are built-in formulas for common calculations.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Every formula begins with =. Operators include +, -, *, and /. SUM adds values; AVERAGE calculates their mean; MIN returns the smallest value; MAX returns the largest; COUNT counts cells containing numbers. Example: =SUM(B2:B6).
+
+## 3. Real-life example
+A shopkeeper can total daily sales, calculate average sales, and find the highest and lowest sales for a week.
+
+## 4. Learn by doing: mini-project
+Enter five daily sales amounts in B2:B6. In separate cells calculate total, average, minimum, maximum, and count using =SUM(B2:B6), =AVERAGE(B2:B6), =MIN(B2:B6), =MAX(B2:B6), and =COUNT(B2:B6).
+
+## 5. Practice task
+Change one sales amount and observe how the five results change. Check that your formulas refer to the correct range.
+
+## Key takeaway
+You should be able to explain this topic in your own words and use it in a simple worksheet.
 
 ---
 
-[Back to the Excel Learning Portfolio](../README.md)
+[Back to the Excel Learning Portfolio](../README.md) · [Basic Excel folder](./)
