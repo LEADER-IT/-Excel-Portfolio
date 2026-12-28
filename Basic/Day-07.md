@@ -18,6 +18,10 @@ Convert your expense list from Day 3 into a table named Expenses. Add a new expe
 ## 5. Practice task
 Explain two advantages of using a Table instead of an ordinary cell range.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** You can view and edit a simple structured table on mobile, but creating or changing some Excel Table features is easier on a laptop. In desktop Excel, select the data and choose Insert > Table. In Google Sheets, use a clean header row, filters, alternating colours, and a consistent data range; Sheets does not use Excel Table objects in exactly the same way.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
