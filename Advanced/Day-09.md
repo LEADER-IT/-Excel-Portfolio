@@ -3,14 +3,23 @@
 ## Topic
 Macros, VBA and Automation
 
-## Lesson overview
-Understand how macros can automate repetitive Excel tasks and get introduced to VBA as a way to customise automation.
+## 1. Meaning
+A macro records or runs a sequence of actions; VBA is the programming language used to create and customise many Excel automations.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Use the Macro Recorder to capture repetitive steps where available. Save macro-enabled workbooks in .xlsm format. VBA can use procedures, variables, and Excel objects to automate tasks. Only enable macros from trusted sources; macros can carry security risks.
+
+## 3. Real-life example
+An office worker repeatedly formats a weekly report and can automate consistent steps with a macro.
+
+## 4. Learn by doing: mini-project
+Practise recording a macro that formats a small report's headings and columns. Save a copy as an .xlsm file if your Excel version supports macros. Review the recorded steps before running it again.
+
+## 5. Practice task
+Explain the difference between recording a macro and writing VBA code. Why should unknown macros not be enabled?
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
