@@ -18,6 +18,10 @@ Create a sales table with Region, Product, Month, and Amount. Calculate the tota
 ## 5. Practice task
 Change one criterion and verify that each result changes as expected.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Enter SUMIFS, COUNTIFS, AVERAGEIFS, MAXIFS, and MINIFS formulas on either device. Mobile is fine for short practice datasets; a laptop is better for long criteria ranges and debugging. Check that all criteria ranges cover matching rows.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
