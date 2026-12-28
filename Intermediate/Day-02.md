@@ -18,6 +18,10 @@ Create columns for attendance and marks. Use IF with AND to return Eligible only
 ## 5. Practice task
 Write one example where AND is suitable and one where OR is suitable.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Enter AND or OR inside an IF formula on either device. On mobile, type the formula carefully and review the result; on a laptop, copy the formula down using the fill handle. Both Excel and Google Sheets support these logical functions.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
