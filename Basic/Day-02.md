@@ -18,6 +18,10 @@ Create a table with Name, Roll No, English, IT, and Maths headings. Enter five s
 ## 5. Practice task
 Write the cell addresses of three cells and identify the range containing all five students' marks.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, tap a cell to see its address and drag the selection handles to select a range. On a laptop, click a cell and drag across cells; use the Name Box to jump to an address or range. The cell-address rules are the same in Excel and Google Sheets.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
