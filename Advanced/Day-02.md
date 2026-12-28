@@ -18,6 +18,10 @@ Create a candidate list. Use FILTER to show one city, SORTBY to order by score, 
 ## 5. Practice task
 What happens if a cell blocks the spill range? Clear the blocking cell and observe the result.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), with Laptop recommended.** Dynamic-array formulas can be entered on mobile, but reviewing spilled results and larger ranges is easier on a laptop. FILTER, SORT, SORTBY, UNIQUE, and SEQUENCE are supported in modern Excel; Google Sheets has equivalent functions, though names or behaviour can differ. Older Excel versions may not support all of them.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
