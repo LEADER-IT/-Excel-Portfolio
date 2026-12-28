@@ -3,14 +3,23 @@
 ## Topic
 IF, Nested IF and IFS
 
-## Lesson overview
-Use conditional formulas to return results based on criteria. Practise IF, multiple conditions with nested IF, and the IFS function.
+## 1. Meaning
+IF returns one result when a condition is true and another when it is false. Nested IF and IFS handle multiple possible outcomes.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Syntax: =IF(test,value_if_true,value_if_false). Example: =IF(C2>=35,"Pass","Fail"). Nested IF places one IF inside another; IFS tests several conditions in order. Ensure conditions are ordered carefully and include a sensible final outcome.
+
+## 3. Real-life example
+A teacher labels marks as Pass or Fail, or assigns grades based on score bands.
+
+## 4. Learn by doing: mini-project
+Create a marks table and use IF to show Pass/Fail. Add a grade column with nested IF or IFS for A, B, C, and Needs Improvement bands; define your own score boundaries in the sheet.
+
+## 5. Practice task
+Test a mark on each boundary and check that the correct label appears.
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
