@@ -18,6 +18,10 @@ Extend the Day 7 workbook: add a Timeline if your date field supports it, add a 
 ## 5. Practice task
 Refresh the PivotTable after adding a source record and test every dashboard filter.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop strongly recommended.** Use mobile to view and filter a finished dashboard where supported. Build or modify PivotTables, PivotCharts, slicers, timelines, and dashboard layouts on a laptop. Google Sheets supports pivot tables, charts, and slicers, but Excel timelines and some PivotChart interactions are not identical.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
