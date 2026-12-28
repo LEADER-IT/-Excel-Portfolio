@@ -18,6 +18,10 @@ Create a product catalogue with ID, Name, and Price. Use XLOOKUP to return the n
 ## 5. Practice task
 Test an existing ID and a missing ID. Explain how the not-found result helps the user.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop recommended.** Lookup formulas can be typed on mobile, but comparing ranges and fixing references is easier on a laptop. XLOOKUP and XMATCH require a supported Excel version; Google Sheets has XLOOKUP in supported accounts and also offers INDEX/MATCH. HLOOKUP and INDEX/MATCH are widely supported. Check function availability in your app.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
