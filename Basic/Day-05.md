@@ -18,6 +18,10 @@ Enter product prices in B2:B6 and a tax rate in E1. In C2 enter =B2*$E$1 and cop
 ## 5. Practice task
 Explain why the tax-rate reference must be absolute and identify which part of the formula should change when copied.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, type the dollar signs directly in the formula, for example =B2*$E$1, then copy the formula using the fill handle if available or copy and paste it. On a laptop, enter the formula and drag the fill handle down; F4 can help cycle reference types in desktop Excel. Google Sheets also supports $ absolute references.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
