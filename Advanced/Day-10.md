@@ -18,6 +18,10 @@ Create a mini sales analysis workbook with a clean data table, at least one look
 ## 5. Practice task
 Test formulas with known values, check missing lookup results, refresh summaries, and explain three insights from the project.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop recommended for the final project.** You can enter data and practise formulas on mobile. Use a laptop for the complete workbook, charts, PivotTables, formatting, printing, and final testing. If using Google Sheets, note any Excel-only features that need a different method or desktop Excel.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
