@@ -3,14 +3,23 @@
 ## Topic
 Sorting, Filtering and Managing Data
 
-## Lesson overview
-Arrange records using sorting and display selected records using filters. Learn basic techniques for managing worksheet data.
+## 1. Meaning
+Sorting changes record order; filtering shows only records matching selected conditions.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Sort text alphabetically, numbers by value, or dates chronologically. Use Filter on headings to display selected categories or criteria. Keep each record together in one row.
+
+## 3. Real-life example
+A teacher sorts student marks from highest to lowest or filters to see students below passing marks.
+
+## 4. Learn by doing: mini-project
+Create eight student records. Sort marks descending, then filter to show marks below 35. Clear the filter afterward.
+
+## 5. Practice task
+Check that sorting moved whole records, not just one column.
+
+## Key takeaway
+Explain the concept in your own words and practise it in a worksheet.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
