@@ -18,6 +18,10 @@ Create a workbook named Shop-Records. Rename Sheet1 to January Sales, add a Febr
 ## 5. Practice task
 Identify the Ribbon, Formula Bar, Name Box, sheet tabs, and status bar. Explain the difference between a workbook and a worksheet.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, open Excel or Google Sheets, tap the + button to create a blank spreadsheet, use the sheet tabs to add or rename sheets, and use the menu to save or rename the file. On a laptop, open Excel or Google Sheets, choose a blank workbook, double-click a sheet tab to rename it, use the + beside the tabs to add a sheet, and save or rename the file. The mobile layout may place commands inside menus rather than the top Ribbon.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
