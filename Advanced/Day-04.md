@@ -18,6 +18,10 @@ Create sample codes such as IT-MUM-2026. Extract parts around hyphens, replace a
 ## 5. Practice task
 Compare FIND and SEARCH, and test EDATE with a date at the end of a month.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop recommended.** Basic text and date formulas can be entered on mobile; a laptop is easier for long formulas and testing. TEXTSPLIT, TEXTBEFORE, and TEXTAFTER need a supported Excel version; Google Sheets provides similar text-splitting and text-extraction functions, but exact syntax can differ. Verify each function in your app.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
