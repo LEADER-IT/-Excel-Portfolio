@@ -18,6 +18,10 @@ Create an expense table with Category and Amount. Use SUMIF to total one categor
 ## 5. Practice task
 Change one category label and verify how the three results respond.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Type SUMIF, COUNTIF, or AVERAGEIF formulas into cells on either device. Mobile is suitable for a small practice table; a laptop is easier when selecting long ranges and checking criteria. These functions are available in Excel and Google Sheets.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
