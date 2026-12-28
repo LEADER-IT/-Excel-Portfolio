@@ -18,6 +18,10 @@ Build a simple profit model with Price, Quantity, Cost, and Profit. Use Goal See
 ## 5. Practice task
 State which What-If tool is suitable when you need to change one input to reach a target.
 
+## 6. Device guide
+
+**Works on: Laptop recommended; Mobile limited.** Goal Seek, Scenario Manager, Data Tables, and Solver are desktop-oriented Excel tools and may not be available in mobile apps or Google Sheets in the same form. Use Excel desktop for the full lesson. On mobile, review the concepts and practise the underlying calculations with simple formulas; Google Sheets can handle some what-if calculations manually but does not provide identical tools.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
