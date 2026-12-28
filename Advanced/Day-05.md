@@ -18,6 +18,10 @@ Create a commission sheet. Use LET to name sales and rate values inside a formul
 ## 5. Practice task
 Rewrite a long repeated calculation using LET and explain how naming intermediate values improves clarity.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but Laptop recommended.** Logical formulas can be entered on mobile. LET and LAMBDA are best practised on a laptop because they involve longer formulas and are version-dependent. Modern Excel supports LET and LAMBDA; Google Sheets supports LET and named functions, but LAMBDA-related syntax and availability differ.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
