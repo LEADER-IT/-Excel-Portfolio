@@ -3,14 +3,23 @@
 ## Topic
 PivotTables and PivotCharts
 
-## Lesson overview
-Summarise and analyse datasets with PivotTables and present summaries visually with PivotCharts.
+## 1. Meaning
+A PivotTable summarises a dataset by grouping and aggregating values; a PivotChart visualises that summary.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Start with a clean table containing one header row and no blank columns. Choose Insert > PivotTable, then place fields in Rows, Columns, Values, and Filters. Check whether numeric fields are summarised by Sum or Count as intended. Insert a PivotChart to visualise the result.
+
+## 3. Real-life example
+A retailer can summarise total sales by product, month, or salesperson without writing many formulas.
+
+## 4. Learn by doing: mini-project
+Create a sales table with Date, Product, Salesperson, and Amount. Build a PivotTable showing total Amount by Product and a PivotChart for comparison.
+
+## 5. Practice task
+Refresh the PivotTable after adding a new source record and check whether the new data is included.
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
