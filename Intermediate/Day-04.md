@@ -18,6 +18,10 @@ Enter sample full names and product codes. Extract first three code characters, 
 ## 5. Practice task
 Predict the output of LEFT, RIGHT, MID, and LEN for one sample text.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Enter text-function formulas in either app. On mobile, use a small sample table and tap the formula bar to edit; on a laptop, copy formulas down with the fill handle. LEFT, RIGHT, MID, LEN, and TRIM are supported in Excel and Google Sheets.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
