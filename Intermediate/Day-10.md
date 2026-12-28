@@ -18,6 +18,10 @@ Build a small staff or sales tracker. Include a dropdown, one IF formula, one co
 ## 5. Practice task
 Complete the workbook without looking at notes, then inspect each formula and correct errors.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** Complete short formula revision tasks on mobile or laptop. For a full revision workbook with multiple sheets, charts, filters, and PivotTables, use a laptop for easier navigation. Open the same file in Excel or Google Sheets and check whether any feature behaves differently.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
