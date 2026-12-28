@@ -3,14 +3,23 @@
 ## Topic
 Excel Formatting
 
-## Lesson overview
-Review and practise formatting options to improve the readability and professional appearance of worksheets.
+## 1. Meaning
+Formatting controls how worksheet information looks so that it is clear, consistent, and easy to read.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Use font and fill, borders, alignment, wrap text, column width, row height, and number formats such as date, percentage, and currency. Formatting should make meaning clearer and should not hide data.
+
+## 3. Real-life example
+A monthly budget uses currency formatting for expenses, bold headings, and a distinct total row.
+
+## 4. Learn by doing: mini-project
+Format a budget sheet with a title, bold headings, currency values, borders, suitable widths, and a highlighted total row.
+
+## 5. Practice task
+Review your sheet and remove any formatting that makes it harder to read.
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
