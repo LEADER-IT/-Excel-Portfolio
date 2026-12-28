@@ -18,6 +18,10 @@ Build a class marksheet with names, three subject marks, total, and average. For
 ## 5. Practice task
 Check for clipped columns, blank pages, missing headings, and incorrect formulas.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), but printing is easier on a laptop.** On mobile, use the app's Share/Export or Print option if supported. On a laptop, open File > Print, check page orientation, margins, scaling, and print preview. Google Sheets and Excel have different menus, but both let you prepare a sheet for printing.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
