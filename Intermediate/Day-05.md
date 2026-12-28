@@ -18,6 +18,10 @@ Create First Name, Last Name, Joining Date columns. Build a full name with CONCA
 ## 5. Practice task
 Explain why TEXT returns text and why the original date value may be preferable for date calculations.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop), with version differences.** UPPER, LOWER, CONCAT, and TEXT can be entered on either device. Use a laptop for easier formula editing and copying. CONCAT and TEXT are supported in Excel and Google Sheets; if a function name or separator differs in your app, check its function suggestions.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
