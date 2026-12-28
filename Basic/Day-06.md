@@ -18,6 +18,10 @@ Create eight student records. Sort marks descending, then filter to show marks b
 ## 5. Practice task
 Check that sorting moved whole records, not just one column.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, select the data and open the menu to find Sort or Filter; use the filter arrows in the heading row. On a laptop, use Data > Sort and Filter in Excel, or Data > Create a filter in Google Sheets. Keep one clear heading row and avoid blank rows inside the table.
+
 ## Key takeaway
 Explain the concept in your own words and practise it in a worksheet.
 
