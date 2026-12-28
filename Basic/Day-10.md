@@ -18,6 +18,10 @@ Format a budget sheet with a title, bold headings, currency values, borders, sui
 ## 5. Practice task
 Review your sheet and remove any formatting that makes it harder to read.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, select cells and use the formatting toolbar/menu. On a laptop, use Excel's Home tab or Google Sheets' toolbar and Format menu. Practise number, date, currency, alignment, border, and text formatting; menu locations may differ.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
