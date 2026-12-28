@@ -18,6 +18,10 @@ Practise recording a macro that formats a small report's headings and columns. S
 ## 5. Practice task
 Explain the difference between recording a macro and writing VBA code. Why should unknown macros not be enabled?
 
+## 6. Device guide
+
+**Works on: Laptop only for full practice; Mobile for viewing concepts/files.** Excel VBA macros require desktop Excel on supported Windows or Mac versions; Excel mobile and Google Sheets do not run VBA. Google Sheets uses Apps Script, which is a different automation system. Use a laptop with desktop Excel to create, save, and test VBA macros; do not enable macros from untrusted files.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
