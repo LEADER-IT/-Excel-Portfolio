@@ -18,6 +18,10 @@ Create a marks table and use IF to show Pass/Fail. Add a grade column with neste
 ## 5. Practice task
 Test a mark on each boundary and check that the correct label appears.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, tap a cell and enter an IF formula; use the formula suggestions and check each bracket carefully. On a laptop, type the formula and use the function helper if needed. IF, nested IF, and IFS are supported in current Excel and Google Sheets, though separators may vary by regional settings.
+
 ## Key takeaway
 Understand the idea, practise it in Excel, and check your result with sample data.
 
