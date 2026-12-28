@@ -3,14 +3,24 @@
 ## Topic
 Conditional Formatting
 
-## Lesson overview
-Use conditional formatting to highlight cells based on rules or values, making important information easier to identify.
+## 1. Meaning
+Conditional Formatting changes a cell's appearance automatically when its value meets a rule.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+Select a range, open Home > Conditional Formatting, and choose a rule such as Greater Than, Less Than, Duplicate Values, or Data Bars. Rules help highlight important values while leaving the underlying data unchanged.
+
+## 3. Real-life example
+A teacher can highlight marks below 35 in red so students who need support are easy to identify.
+
+## 4. Learn by doing: mini-project
+In a marks table, select the marks column and create a rule to highlight values below 35. Add another rule to highlight values 75 or higher.
+
+## 5. Practice task
+Change a mark so it crosses a rule threshold and observe how its appearance updates.
+
+## Key takeaway
+You should be able to explain this topic in your own words and use it in a simple worksheet.
 
 ---
 
-[Back to the Excel Learning Portfolio](../README.md)
+[Back to the Excel Learning Portfolio](../README.md) · [Basic Excel folder](./)
