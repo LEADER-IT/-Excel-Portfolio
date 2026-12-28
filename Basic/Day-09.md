@@ -3,14 +3,23 @@
 ## Topic
 Ranges in Excel: Beginner to Practical Level
 
-## Lesson overview
-Build confidence selecting, naming, and working with cell ranges in practical worksheet tasks.
+## 1. Meaning
+A range is one cell or a group of cells selected or referenced together.
 
-## Learning focus
-- Understand the purpose of the topic and where it is useful in Excel.
-- Practise the relevant feature or functions in a worksheet.
-- Apply the concept to organise, calculate, or analyse data accurately.
+## 2. Explanation
+A1:A10 is a vertical range, A1:D1 is horizontal, and A1:D10 is rectangular. The Name Box can select a range quickly. Formulas such as =SUM(C2:C20) use ranges as inputs.
+
+## 3. Real-life example
+A teacher selects a marks range to calculate a subject total or apply the same number format to every student's marks.
+
+## 4. Learn by doing: mini-project
+Create a 10-student marksheet. Select the full table, the marks column, and the heading row. Calculate the total marks using a range formula.
+
+## 5. Practice task
+Write three range references and describe which cells each includes.
+
+## Key takeaway
+Understand the idea, practise it in Excel, and check your result with sample data.
 
 ---
-
 [Back to the Excel Learning Portfolio](../README.md)
