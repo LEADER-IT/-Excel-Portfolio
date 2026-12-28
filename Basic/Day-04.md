@@ -18,6 +18,10 @@ Enter five daily sales amounts in B2:B6. In separate cells calculate total, aver
 ## 5. Practice task
 Change one sales amount and observe how the five results change. Check that your formulas refer to the correct range.
 
+## 6. Device guide
+
+**Works on: Both (Mobile and Laptop).** On mobile, tap the result cell, type the formula beginning with =, and tap the check mark/Enter. On a laptop, select the result cell, type the formula in the cell or formula bar, and press Enter. These basic functions work in current Excel and Google Sheets; check the selected range carefully.
+
 ## Key takeaway
 You should be able to explain this topic in your own words and use it in a simple worksheet.
 
